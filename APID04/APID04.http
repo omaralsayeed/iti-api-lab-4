@@ -1,0 +1,6 @@
+@APID04_HostAddress = http://localhost:5135
+
+GET {{APID04_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

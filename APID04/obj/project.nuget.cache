@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "OSeCPaZ9kdM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Omar El-Sayed\\source\\repos\\APID04\\APID04\\APID04.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.4\\microsoft.aspnetcore.authentication.jwtbearer.10.0.4.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.8.0\\microsoft.identitymodel.abstractions.8.8.0.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.8.0\\microsoft.identitymodel.jsonwebtokens.8.8.0.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.identitymodel.logging\\8.8.0\\microsoft.identitymodel.logging.8.8.0.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.0.1\\microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.0.1\\microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.8.0\\microsoft.identitymodel.tokens.8.8.0.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Omar El-Sayed\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.8.0\\system.identitymodel.tokens.jwt.8.8.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "APID04 depends on System.IdentityModel.Tokens.Jwt (>= 8.7.1) but System.IdentityModel.Tokens.Jwt 8.7.1 was not found. System.IdentityModel.Tokens.Jwt 8.8.0 was resolved instead.",
+      "projectPath": "C:\\Users\\Omar El-Sayed\\source\\repos\\APID04\\APID04\\APID04.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Omar El-Sayed\\source\\repos\\APID04\\APID04\\APID04.csproj",
+      "libraryId": "System.IdentityModel.Tokens.Jwt",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
